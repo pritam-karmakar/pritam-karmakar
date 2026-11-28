@@ -5,10 +5,10 @@
 </picture>
 
 <p align="center">
-<a href="https://linkedin.com/in/pritamkarmakarofficial"><img src="https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn" /></a>
-<a href="https://leetcode.com/pritam-karmakar"><img src="https://img.shields.io/badge/LeetCode-161B22?style=for-the-badge&logo=leetcode&logoColor=FFA116" alt="LeetCode" /></a>
-<a href="https://twitter.com/_pritamkarmakar"><img src="https://img.shields.io/badge/X-161B22?style=for-the-badge&logo=x&logoColor=FFFFFF" alt="X" /></a>
-<a href="mailto:devengineer.pritam@gmail.com"><img src="https://img.shields.io/badge/Email-161B22?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" /></a>
+<a href="https://linkedin.com/in/pritamkarmakarofficial"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/badge-linkedin-dark.svg"><img src="./assets/badge-linkedin-light.svg" alt="LinkedIn" /></picture></a>
+<a href="https://leetcode.com/pritam-karmakar"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/LeetCode-161B22?style=flat-square&amp;logo=leetcode&amp;logoColor=FFA116"><img src="https://img.shields.io/badge/LeetCode-EEF2F6?style=flat-square&amp;logo=leetcode&amp;logoColor=B36B00" alt="LeetCode" /></picture></a>
+<a href="https://twitter.com/_pritamkarmakar"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/X-161B22?style=flat-square&amp;logo=x&amp;logoColor=FFFFFF"><img src="https://img.shields.io/badge/X-EEF2F6?style=flat-square&amp;logo=x&amp;logoColor=24292F" alt="X" /></picture></a>
+<a href="mailto:devengineer.pritam@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Email-161B22?style=flat-square&amp;logo=gmail&amp;logoColor=EA4335"><img src="https://img.shields.io/badge/Email-EEF2F6?style=flat-square&amp;logo=gmail&amp;logoColor=D93025" alt="Email" /></picture></a>
 </p>
 
 
@@ -44,33 +44,10 @@ I am a **software developer with 3.5+ years of experience** building real-world 
   <img src="./assets/section-03-light.svg" width="100%" alt="03 / Technology Stack" />
 </picture>
 
-**Languages**
-
-![PHP](https://img.shields.io/badge/PHP-161B22?style=flat-square&logo=php&logoColor=8993BE) ![JavaScript](https://img.shields.io/badge/JavaScript-161B22?style=flat-square&logo=javascript&logoColor=F7DF1E) ![TypeScript](https://img.shields.io/badge/TypeScript-161B22?style=flat-square&logo=typescript&logoColor=3178C6) ![C++](https://img.shields.io/badge/C%2B%2B-161B22?style=flat-square&logo=cplusplus&logoColor=659AD2)
-
-**Backend**
-
-![Laravel](https://img.shields.io/badge/Laravel-161B22?style=flat-square&logo=laravel&logoColor=FF2D20) ![Node.js](https://img.shields.io/badge/Node.js-161B22?style=flat-square&logo=nodedotjs&logoColor=68A063) ![NestJS](https://img.shields.io/badge/NestJS-161B22?style=flat-square&logo=nestjs&logoColor=E0234E) ![Express.js](https://img.shields.io/badge/Express.js-161B22?style=flat-square&logo=express&logoColor=FFFFFF)
-
-**Databases**
-
-![MySQL](https://img.shields.io/badge/MySQL-161B22?style=flat-square&logo=mysql&logoColor=69A5D0) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-161B22?style=flat-square&logo=postgresql&logoColor=699ECA) ![MongoDB](https://img.shields.io/badge/MongoDB-161B22?style=flat-square&logo=mongodb&logoColor=47A248) ![MariaDB](https://img.shields.io/badge/MariaDB-161B22?style=flat-square&logo=mariadb&logoColor=C49A80) <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" width="20" alt="SQL Server logo" /> ![SQL Server](https://img.shields.io/badge/SQL_Server-161B22?style=flat-square)
-
-**Caching & messaging**
-
-![Redis](https://img.shields.io/badge/Redis-161B22?style=flat-square&logo=redis&logoColor=DC382D) ![RabbitMQ](https://img.shields.io/badge/RabbitMQ-161B22?style=flat-square&logo=rabbitmq&logoColor=FF6600)
-
-**Infrastructure**
-
-![Docker](https://img.shields.io/badge/Docker-161B22?style=flat-square&logo=docker&logoColor=2496ED) ![Linux](https://img.shields.io/badge/Linux-161B22?style=flat-square&logo=linux&logoColor=FCC624) ![Nginx](https://img.shields.io/badge/Nginx-161B22?style=flat-square&logo=nginx&logoColor=009639) ![Grafana](https://img.shields.io/badge/Grafana-161B22?style=flat-square&logo=grafana&logoColor=F46800) ![Git](https://img.shields.io/badge/Git-161B22?style=flat-square&logo=git&logoColor=F05032)
-
-**Frontend & mobile**
-
-![React](https://img.shields.io/badge/React-161B22?style=flat-square&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-161B22?style=flat-square&logo=nextdotjs&logoColor=FFFFFF) ![React Native](https://img.shields.io/badge/React_Native-161B22?style=flat-square&logo=react&logoColor=61DAFB) ![Bootstrap](https://img.shields.io/badge/Bootstrap-161B22?style=flat-square&logo=bootstrap&logoColor=A78BFA) ![CSS3](https://img.shields.io/badge/CSS3-161B22?style=flat-square&logo=css&logoColor=38BDF8) ![Chart.js](https://img.shields.io/badge/Chart.js-161B22?style=flat-square&logo=chartdotjs&logoColor=FF6384)
-
-**Tools**
-
-![Postman](https://img.shields.io/badge/Postman-161B22?style=flat-square&logo=postman&logoColor=FF6C37) ![Figma](https://img.shields.io/badge/Figma-161B22?style=flat-square&logo=figma&logoColor=F24E1E)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/tech-stack.svg">
+  <img src="./assets/tech-stack-light.svg" width="100%" alt="Languages: PHP, JavaScript, TypeScript, C++; Backend: Laravel, Node.js, NestJS, Express.js; Databases: MySQL, PostgreSQL, MongoDB, MariaDB, SQL Server; Caching &amp; messaging: Redis, RabbitMQ; Infrastructure: Docker, Linux, Nginx, Grafana, Git; Frontend &amp; mobile: React, Next.js, React Native, Bootstrap, CSS3, Chart.js; Tools: Postman, Figma" />
+</picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/section-04.svg">
