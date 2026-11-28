@@ -1,151 +1,120 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
+  <img src="./assets/banner-light.svg" width="100%" alt="Pritam Karmakar — Software Developer" />
+</picture>
 
-<!-- ==================== HEADER ==================== -->
+<p align="center">
+<a href="https://linkedin.com/in/pritamkarmakarofficial"><img src="https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn" /></a>
+<a href="https://leetcode.com/pritam-karmakar"><img src="https://img.shields.io/badge/LeetCode-161B22?style=for-the-badge&logo=leetcode&logoColor=FFA116" alt="LeetCode" /></a>
+<a href="https://twitter.com/_pritamkarmakar"><img src="https://img.shields.io/badge/X-161B22?style=for-the-badge&logo=x&logoColor=FFFFFF" alt="X" /></a>
+<a href="mailto:devengineer.pritam@gmail.com"><img src="https://img.shields.io/badge/Email-161B22?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" /></a>
+</p>
 
-<div align="center">
-  <img src="./assets/banner.svg" width="100%"
-       alt="Pritam Karmakar | Software Developer" />
-</div>
 
-<!-- ==================== ABOUT ME ==================== -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/section-01.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/section-01-light.svg">
+  <img src="./assets/section-01-light.svg" width="100%" alt="01 / About Me" />
+</picture>
 
-## 01 / About Me
+I am a **software developer with 3.5+ years of experience** building real-world applications, focused on backend engineering, reliable architecture and clean code. My background in Electrical & Electronics Engineering shapes my analytical approach to practical problem-solving.
 
-> **Curiosity drives my learning. Engineering shapes my thinking. Technology brings my ideas to life.**
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/overview.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/overview-light.svg">
+  <img src="./assets/overview-light.svg" width="100%" alt="3.5+ years of experience; Backend; B.Tech" />
+</picture>
 
-I'm a **Software Developer with 3.5+ years of experience** building real-world applications, with a strong focus on backend development, software architecture, and scalable solutions.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/section-02.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/section-02-light.svg">
+  <img src="./assets/section-02-light.svg" width="100%" alt="02 / Engineering Focus" />
+</picture>
 
-With an academic foundation in **Electrical & Electronics Engineering**, I bring an analytical and multidisciplinary perspective to software development — combining engineering principles with practical problem-solving.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/focus.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/focus-light.svg">
+  <img src="./assets/focus-light.svg" width="100%" alt="Backend engineering; Database engineering; System design; Infrastructure" />
+</picture>
 
-I believe great software is not just about writing code, but about designing systems that are **reliable, maintainable, efficient, and meaningful.**
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/section-03.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/section-03-light.svg">
+  <img src="./assets/section-03-light.svg" width="100%" alt="03 / Technology Stack" />
+</picture>
 
-### Engineering Focus
+**Languages**
 
-- ⚙️ Backend Engineering & API Development
-- 🏗️ Software Architecture & System Design
-- 🗄️ Database Design & Performance Optimization
-- 🐳 Containerization & Infrastructure
-- 🧩 Data Structures, Algorithms & Problem Solving
-- 🌱 Continuous Learning & Engineering Excellence
+![PHP](https://img.shields.io/badge/PHP-161B22?style=flat-square&logo=php&logoColor=8993BE) ![JavaScript](https://img.shields.io/badge/JavaScript-161B22?style=flat-square&logo=javascript&logoColor=F7DF1E) ![TypeScript](https://img.shields.io/badge/TypeScript-161B22?style=flat-square&logo=typescript&logoColor=3178C6) ![C++](https://img.shields.io/badge/C%2B%2B-161B22?style=flat-square&logo=cplusplus&logoColor=659AD2)
 
-<!-- ==================== TECH STACK ==================== -->
+**Backend**
 
-## 02 / Technical Arsenal
+![Laravel](https://img.shields.io/badge/Laravel-161B22?style=flat-square&logo=laravel&logoColor=FF2D20) ![Node.js](https://img.shields.io/badge/Node.js-161B22?style=flat-square&logo=nodedotjs&logoColor=68A063) ![NestJS](https://img.shields.io/badge/NestJS-161B22?style=flat-square&logo=nestjs&logoColor=E0234E) ![Express.js](https://img.shields.io/badge/Express.js-161B22?style=flat-square&logo=express&logoColor=FFFFFF)
 
-### Programming Languages
+**Databases**
 
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-161B22?style=flat-square&logo=mysql&logoColor=69A5D0) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-161B22?style=flat-square&logo=postgresql&logoColor=699ECA) ![MongoDB](https://img.shields.io/badge/MongoDB-161B22?style=flat-square&logo=mongodb&logoColor=47A248) ![MariaDB](https://img.shields.io/badge/MariaDB-161B22?style=flat-square&logo=mariadb&logoColor=C49A80) <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" width="20" alt="SQL Server logo" /> ![SQL Server](https://img.shields.io/badge/SQL_Server-161B22?style=flat-square)
 
-### Backend Engineering
+**Caching & messaging**
 
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-202020?style=for-the-badge&logo=express&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-161B22?style=flat-square&logo=redis&logoColor=DC382D) ![RabbitMQ](https://img.shields.io/badge/RabbitMQ-161B22?style=flat-square&logo=rabbitmq&logoColor=FF6600)
 
-### Databases & Data Management
+**Infrastructure**
 
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-161B22?style=flat-square&logo=docker&logoColor=2496ED) ![Linux](https://img.shields.io/badge/Linux-161B22?style=flat-square&logo=linux&logoColor=FCC624) ![Nginx](https://img.shields.io/badge/Nginx-161B22?style=flat-square&logo=nginx&logoColor=009639) ![Grafana](https://img.shields.io/badge/Grafana-161B22?style=flat-square&logo=grafana&logoColor=F46800) ![Git](https://img.shields.io/badge/Git-161B22?style=flat-square&logo=git&logoColor=F05032)
 
-### Caching & Message Queues
+**Frontend & mobile**
 
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white)
+![React](https://img.shields.io/badge/React-161B22?style=flat-square&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-161B22?style=flat-square&logo=nextdotjs&logoColor=FFFFFF) ![React Native](https://img.shields.io/badge/React_Native-161B22?style=flat-square&logo=react&logoColor=61DAFB) ![Bootstrap](https://img.shields.io/badge/Bootstrap-161B22?style=flat-square&logo=bootstrap&logoColor=A78BFA) ![CSS3](https://img.shields.io/badge/CSS3-161B22?style=flat-square&logo=css&logoColor=38BDF8) ![Chart.js](https://img.shields.io/badge/Chart.js-161B22?style=flat-square&logo=chartdotjs&logoColor=FF6384)
 
-### Infrastructure, DevOps & Monitoring
+**Tools**
 
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-161B22?style=flat-square&logo=postman&logoColor=FF6C37) ![Figma](https://img.shields.io/badge/Figma-161B22?style=flat-square&logo=figma&logoColor=F24E1E)
 
-### Frontend & Mobile Development
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/section-04.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/section-04-light.svg">
+  <img src="./assets/section-04-light.svg" width="100%" alt="04 / Currently Learning & Exploring" />
+</picture>
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Chart.js](https://img.shields.io/badge/Chart.js-FF6384?style=for-the-badge&logo=chartdotjs&logoColor=white)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/learning.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/learning-light.svg">
+  <img src="./assets/learning-light.svg" width="100%" alt="System architecture; Problem solving; Computer science; Engineering principles" />
+</picture>
 
-### Development & Design Tools
-
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-1E1E1E?style=for-the-badge&logo=figma&logoColor=white)
-
-<!-- ==================== CURRENT FOCUS ==================== -->
-
-## 03 / Currently Exploring
-
-```yaml
-engineering:
-  - Low-Level Design
-  - High-Level Design
-  - Software Design Patterns
-  - Scalable System Architecture
-
-computer_science:
-  - Data Structures & Algorithms
-  - Operating Systems
-  - Computer Networks
-  - Database Management Systems
-
-philosophy:
-  - Understand the fundamentals
-  - Think before implementing
-  - Build for maintainability
-  - Never stop learning
-```
-
-<!-- ==================== GITHUB ANALYTICS ==================== -->
-
-## 04 / GitHub Analytics
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/section-05.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/section-05-light.svg">
+  <img src="./assets/section-05-light.svg" width="100%" alt="05 / GitHub Analytics" />
+</picture>
 
 <div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=pritam-karmakar&show_icons=true&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=5EEAD4&text_color=C9D1D9&rank_icon=github" alt="GitHub statistics" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pritam-karmakar&layout=compact&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9" alt="Most used languages" />
-
-<br/>
-
-<img width="70%" src="https://streak-stats.demolab.com?user=pritam-karmakar&hide_border=true&background=0D1117&ring=38BDF8&fire=5EEAD4&currStreakLabel=38BDF8&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E" alt="GitHub streak" />
-
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=pritam-karmakar&show_icons=true&hide_border=false&border_color=38BDF8&bg_color=00000000&title_color=38BDF8&icon_color=5EEAD4&text_color=C9D1D9">
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=pritam-karmakar&show_icons=true&hide_border=false&border_color=38BDF8&bg_color=00000000&title_color=036B9B&icon_color=087F75&text_color=334155" alt="GitHub statistics" />
+</picture>
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=pritam-karmakar&layout=compact&hide_border=false&border_color=38BDF8&bg_color=00000000&title_color=38BDF8&icon_color=5EEAD4&text_color=C9D1D9">
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pritam-karmakar&layout=compact&hide_border=false&border_color=38BDF8&bg_color=00000000&title_color=036B9B&icon_color=087F75&text_color=334155" alt="Most used languages" />
+</picture>
 </div>
 
-<!-- ==================== ACTIVITY GRAPH ==================== -->
+<p align="center"><a href="https://github.com/pritam-karmakar?tab=repositories">Explore repositories</a> · <a href="https://github.com/pritam-karmakar#contribution-activity">Contribution activity</a></p>
 
-## 05 / Contribution Activity
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/section-06.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/section-06-light.svg">
+  <img src="./assets/section-06-light.svg" width="100%" alt="06 / Beyond the Code" />
+</picture>
 
-<div align="center">
+Nature inspires my approach to engineering: simplicity, adaptability and resilience. I strive to build reliable, maintainable software through thoughtful design and continuous learning.
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=pritam-karmakar&bg_color=0D1117&color=38BDF8&line=5EEAD4&point=FFFFFF&area=true&hide_border=true" alt="Contribution activity" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/footer.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg">
+  <img src="./assets/footer-light.svg" width="100%" alt="Inspired by nature. Driven by curiosity. Built on engineering." />
+</picture>
 
-</div>
-
-<!-- ==================== PERSONAL PHILOSOPHY ==================== -->
-
-## 06 / Beyond the Code
-
-Nature has always been my greatest source of inspiration.
-
-From the efficiency of natural systems to their adaptability and resilience, I believe nature offers powerful lessons for engineering. I carry that curiosity into software development — exploring how complex problems can be solved through simple, thoughtful, and sustainable designs.
-
-<div align="center">
-
-### Inspired by nature. Driven by curiosity. Built on engineering.
-
-**Let's connect, collaborate, and build something meaningful.**
-
-[devengineer.pritam@gmail.com](mailto:devengineer.pritam@gmail.com)
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0F2742,100:0891B2&height=120&section=footer" />
-
-</div>
+<p align="center"><a href="mailto:devengineer.pritam@gmail.com">Let’s connect and build something meaningful.</a></p>
