@@ -21,9 +21,9 @@
 I am a **software developer with ~2 years of experience** building real-world applications, focused on backend engineering, reliable architecture and clean code. My background in Electrical & Electronics Engineering shapes my analytical approach to practical problem-solving.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/overview.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/overview-light.svg">
-  <img src="./assets/overview-light.svg" width="100%" alt="~2 years of experience; Backend; B.Tech" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/overview.svg?v=2">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/overview-light.svg?v=2">
+  <img src="./assets/overview-light.svg?v=2" width="100%" alt="~2 years of experience; Backend; B.Tech" />
 </picture>
 
 <picture>
